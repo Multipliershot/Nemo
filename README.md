@@ -1,4 +1,4 @@
-Download nemo 1.6.0
+Download nemo 1.01
 is the direct link, but please take the time to read this whole page first.
 Help support the development of the nemo project by contributing to ensure its continuous improvement.
 nemo
@@ -27,7 +27,7 @@ The short version
     computer in one go (memory and flash on ME7, flash on ME9), then opens Send
     report with everything filled in. Press Send, and your car gets added in an
     upcoming update.
-    What's new in 1.6.0
+    What's new in 1.01
 
     Fueling: the injector tab (KRKTE / TVUB) now knows 30 more ME7 softwares,
 
@@ -506,13 +506,7 @@ Getting started
 
     When it starts, nemo asks GitHub for the newest nemo version number, so
 
-    it can tell you when an update is out. Nothing is downloaded or installed. A
-
-    test build also asks a public web server (Microsoft, Google or Cloudflare)
-
-    what the date is, to know when its 14 days are up.
-
-    Send report uploads only when you press it. It sends the details you type
+    it can tell you when an update is out. Nothing is downloaded or installed. 
 
     in the form, the car's VIN, this session's ECU reads and logs, your newest
 
@@ -526,20 +520,6 @@ Getting started
 
     no serial numbers).
 
-    Send this log and Send this read also upload only when you press them.
+    
 
-    Each sends one file (the log as a CSV, or the read as a .bin, exactly as it
-
-    was saved), the car's VIN and software, and the name and gearbox from the last
-
-    report form if you filled one in.
-
-    The tuning tools send nothing. They work on your PC from the files
-
-    you give them.
-    If something could not be sent because there was no internet, nemo sends it
-    the next time it is opened. Everything that is sent goes to the project
-    maintainers and is used to fix problems and add support for more software
-    versions.
-    License
-    nemo is free to download and use. Its source code is not published.
+   
